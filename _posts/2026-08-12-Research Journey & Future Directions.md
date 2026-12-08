@@ -7,11 +7,11 @@ title: "Research Journey & Future Directions"
     Kyobin Choo - MICV Lab, CS, Yonsei University
 </h5>
 
-This presentation reviews my research journey in neuroimaging analysis and outlines my future directions. The talk introduces how structural and functional information is extracted from brain MRI, CT, and PET, organized around three core tasks.
-For segmentation, I present a deep learning–based brain CT parcellation model trained with MRI-derived pseudo labels, which enables MRI-free amyloid PET quantification.
-For registration, I discuss group and longitudinal analyses and multi-modal registration, and introduce a mono-modalizing reformulation for extremely heterogeneous modality pairs such as MRI and PET (MICCAI 2025).
-For image-to-image translation, I cover image enhancement and modality transfer, highlighting slice-consistent 3D CT-to-MRI translation with a 2D Brownian bridge diffusion model (MICCAI 2024).
-Finally, I share an ongoing project on translating misaligned paired images by jointly performing translation and registration within a single bridge diffusion process.
+Neuroimaging analysis aims to extract structural and functional information from medical images of the brain, such as MRI, CT, and PET: for example, measuring cortical volume and thickness, locating lesions, or quantifying glucose metabolism and amyloid/tau accumulation in each brain region. In this presentation, I introduce what neuroimaging analysis is and share my research journey on its most essential building blocks.
+First, segmentation divides the brain into anatomical regions and serves as the starting point of almost every quantitative analysis. I share my work on parcellating brain CT so that PET can be quantified without an additional MRI scan.
+Second, registration aligns images across patients, time points, and modalities, making group and longitudinal analyses possible and allowing information from different scans to be combined. I discuss how to align modalities that look extremely different from each other, such as MRI and PET.
+Third, image-to-image translation improves low-quality scans or synthesizes one modality from another. I introduce my work on generating 3D brain MRI from CT with 2D diffusion models while keeping the slices consistent.
+Finally, I talk about my next research direction, which brings translation and registration together for image pairs that are not perfectly aligned.
 
 <!-- [PPT](TODO: Google Drive link) -->
 [CV](https://ckbling.github.io/)
