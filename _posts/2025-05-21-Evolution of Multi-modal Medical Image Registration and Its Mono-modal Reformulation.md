@@ -12,7 +12,7 @@ This seminar provides a comprehensive overview of the evolution of deformable im
 The seminar concludes by introducing a recent approach that reformulates the multi-modal registration problem as a mono-modal one, enabling more robust and efficient optimization. This section will present my own research contributions in this direction.
 
 <!-- [PPT: Embargo]() -->
-[CV](https://drive.google.com/file/d/1jb87jUH81ieTAjD-vCutzxhlF3PKn7EB/view?usp=drive_link)
+[CV](https://ckbling.github.io/)
 
 <i>
     Catering Courtesy of <a href="http://corelab.or.kr/index.php">CoreLab</a>

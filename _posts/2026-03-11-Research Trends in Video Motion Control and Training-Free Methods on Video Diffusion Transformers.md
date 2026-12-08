@@ -12,7 +12,7 @@ In particular, it focuses on user-specified motion control and examines how the 
 Finally, we introduce recent work by Kyobin Choo, which proposes a novel training-free framework for enabling user-specified motion control in DiT-based video generation.
 
 <!-- [PPT](https://docs.google.com/presentation/d/12k57gdD-SyiWHUwCdYcTt1udQZHU1FNl/edit?usp=share_link&ouid=111948851444227468135&rtpof=true&sd=true) -->
-[CV](https://drive.google.com/file/d/1jb87jUH81ieTAjD-vCutzxhlF3PKn7EB/view?usp=drive_link)
+[CV](https://ckbling.github.io/)
 
 <i>
     Catering Courtesy of <a href="http://corelab.or.kr/index.php">CoreLab</a>
