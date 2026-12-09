@@ -8,9 +8,7 @@ speaker: jinwoo-kim
     Jinwoo Kim - CIP Lab, CS, Yonsei University
 </h5>
 
-In this talk, I look back on my research journey at CIPLAB across its past, present, and future. I first revisit my earlier projects from 2020 to 2024, spanning video instance segmentation, auto white balancing, video event boundary detection, neuro-symbolic AI, object-centric learning, and super-resolution, and the lessons each of them left me with.
-I then introduce my current direction, the Diffusion Camera, which asks what a camera and a good photograph should be in the era of generative models, and walk through recent work on generative photography, retouching, reasoning-based photography, and personalized photography.
-Finally, I share where I want to go next: compositional image processing toward unified photography, and redesigning the photography experience itself.
+From 2020 to 2026, my research at CIPLAB has evolved across twelve topics, resulting in over ten publications. In the past, I built a strong foundation in computer vision and computational photography, exploring fundamental problems in visual representation and image formation. In the present, my work expands into generative photography, object-centric learning, video understanding, and neuro-symbolic AI, integrating structured reasoning with data-driven models. Looking toward the future, I aim to develop more unified and interpretable visual intelligence systems that bridge perception, generation, and reasoning.
 
 [PPT](https://drive.google.com/file/d/1_w5qM9K6gWi3ZkyKmzRfLLITQn4pFfZu/view?usp=sharing)
 [CV](https://sites.google.com/view/hello-jinwoo)
