@@ -1,0 +1,25 @@
+{%- comment -%}
+  Comments + reactions via giscus (GitHub Discussions).
+  Rendered only once site.giscus.category_id is set in _config.yml.
+  Each page gets its own discussion, keyed by its URL path.
+{%- endcomment -%}
+{%- if site.giscus.category_id and site.giscus.category_id != "" %}
+<div class="ml-comments">
+  <div class="ml-section"><h2>Comments</h2></div>
+  <script src="https://giscus.app/client.js"
+          data-repo="{{ site.giscus.repo }}"
+          data-repo-id="{{ site.giscus.repo_id }}"
+          data-category="{{ site.giscus.category }}"
+          data-category-id="{{ site.giscus.category_id }}"
+          data-mapping="pathname"
+          data-strict="1"
+          data-reactions-enabled="1"
+          data-emit-metadata="0"
+          data-input-position="top"
+          data-theme="light"
+          data-lang="ko"
+          data-loading="lazy"
+          crossorigin="anonymous"
+          async></script>
+</div>
+{%- endif %}
