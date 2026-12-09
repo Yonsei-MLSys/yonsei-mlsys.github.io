@@ -13,7 +13,7 @@ First, It begins with two papers related with MLLM, which are accepted at IPIU 2
 Next, he introduces two papers which is under-review at ICCV 2025 and going to be submitted at ICCV 2025 Workshop, which focuses on fair generation in diffusion models and robust personalization.
 Finally, he shares his current research intereset.
 
-[PPT](https://drive.google.com/file/d/1afZhYAnWfYOGje5_EtAUwl0j5Qj5Cbdy/view?usp=sharing)
+[PPT](https://drive.google.com/file/d/1stZkgiWF9NRM0ZUqXsZEbJCwt0x9MEA6/view?usp=sharing)
 [CV](https://jasonleex1995.github.io/)
 
 <i>

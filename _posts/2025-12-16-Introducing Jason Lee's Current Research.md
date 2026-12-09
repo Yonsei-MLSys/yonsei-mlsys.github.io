@@ -13,7 +13,7 @@ First, he introduces the research history and current research trend of deep lea
 Next, he introduces the challenges of current image super-resolution models and his attention on specific topic, which is planned to submit at ECCV 2026.
 Finally, he will be discussing about the future of image super-resolution models and the key blue prints of next-generation image super-resolution models.
 
-<!-- [PPT](https://drive.google.com/file/d/1afZhYAnWfYOGje5_EtAUwl0j5Qj5Cbdy/view?usp=sharing) -->
+<!-- [PPT](https://drive.google.com/file/d/1stZkgiWF9NRM0ZUqXsZEbJCwt0x9MEA6/view?usp=sharing) -->
 [CV](https://jasonleex1995.github.io/)
 
 <i>

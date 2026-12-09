@@ -14,7 +14,7 @@ We discuss key innovations such as PagedAttention (vLLM) for memory-efficient in
 These approaches enable higher throughput, lower latency, and reduced hardware costs, making LLM deployment more scalable.
 Finally, we examine the real-world impact of these techniques and future directions in LLM system optimization.
 
-[PPT](https://drive.google.com/file/d/1JV605D35TSxzAVYLJG0ONLL7pLUgJrVJ/view?usp=share_link)
+[PPT](https://drive.google.com/file/d/1Ykquyp4RdECbrlV1KptA5rLxmRsdqOhQ/view?usp=sharing)
 [CV](https://sites.google.com/yonsei.ac.kr/heelim/profile)
 
 <i>

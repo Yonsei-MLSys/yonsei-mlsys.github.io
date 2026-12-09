@@ -18,7 +18,7 @@ This talk brings together two complementary systems that remove the twin roadblo
 Together, Optimus-CC and Pipette show that principled communication compression and topology-aware configuration are both necessary and synergistic for unlocking fast, memory-efficient, and scalable LLM training.
 I want to share the key algorithmic insights of the above papers and some details of recent parallelism with Mixture-of-Expert (MoE) models for future research.
 
-[PPT](https://drive.google.com/file/d/1H1PcCZtoAvq57aV7sSuXZQyvBWnMiTYz/view?usp=sharing)
+[PPT](https://drive.google.com/file/d/1YI1XleY608ZhJgUmiPnlkI_CtOxxpbl8/view?usp=sharing)
 [CV](https://drive.google.com/file/d/1LckkOslFFCAfksnh6m8UHC7SoGLHESq9/view?usp=sharing)
 
 <i>

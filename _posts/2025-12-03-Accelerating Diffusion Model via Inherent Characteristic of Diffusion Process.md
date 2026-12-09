@@ -12,7 +12,7 @@ This presentation provides an overview of the characteristics of diffusion model
 
 Building on these insights, we propose Ditto, a temporal difference–based processing algorithm that exploits temporal similarity under quantization to improve the efficiency of diffusion model execution. Ditto performs full–bit width computation only at the initial time step and processes subsequent steps using temporal differences through the distributive property of layer operations. Furthermore, we introduce an execution–flow optimization that reduces the memory overhead associated with temporal difference processing, further enhancing overall efficiency. Finally, we present Ditto Hardware, a specialized accelerator designed to fully exploit the dynamic characteristics of the proposed algorithm.
 
-[PPT](https://drive.google.com/file/d/1vEhUqSdaqlNiEzZm8AbsB87sBidJJdke/view?usp=share_link)
+[PPT](https://drive.google.com/file/d/1uBxEywyE_8TWRIsa3Q6Luwjrt6cytbe6/view?usp=sharing)
 [CV](https://drive.google.com/file/d/1WOigwiy1R8_foR0iqIZh9dgVxp6GKq7s/view?usp=share_link)
 
 <i>

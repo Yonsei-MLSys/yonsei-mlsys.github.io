@@ -13,7 +13,7 @@ This presentation explores two complementary system-level approaches designed to
 The second approach formulates the tensor mapping problem for PIM as an integer linear programming (ILP) model. Leveraging a layout-aware representation and accurate cost modeling, this method produces optimized mappings that respect the unique data placement and execution constraints of various PIM architectures. Implemented within a modern compiler infrastructure, the framework supports end-to-end mapping from high-level deep learning workloads.
 Together, these systems demonstrate how compiler-based autotuning and formal optimization techniques can significantly advance the usability and performance of PIM system.
 
-[PPT](https://drive.google.com/file/d/11NeyYGH-8w8TYIL47VGFsv8yO1ZgjzvE/view?usp=sharing)
+[PPT](https://drive.google.com/file/d/1dshpY_WEaFCiwZ-Fhq--_pcLwUutZNI2/view?usp=sharing)
 [CV](https://www.linkedin.com/in/hyeoncheol-kim-8a2337285)
 
 <i>

@@ -13,7 +13,7 @@ The talk details the kernel invocation process using a Step-by-Step GEMM example
 Modern compiler technologies covered include torch.compile and TensorRT, highlighting the difficulty associated with optimizing kernel fusion. 
 Finally, the discussion leverages background technologies such as IR, CUDA UVM, CXL, and Intel DSA to explore data offloading solutions for cost-efficient inference and memory shortage issues.
 
-[PPT](https://docs.google.com/presentation/d/1V5BNseV7-hOx0dQ5SAtTESYiJtcXHArAp7LgGjd0a0A/edit?usp=sharing)
+[PPT](https://docs.google.com/presentation/d/1AoIe0VOxuc5YQ48IZVRMVtQ6XdJVPKdzCbtweBVj2Hk/edit?usp=sharing)
 [CV](https://quqqu.github.io/curriculum-vitae/)
 
 <i>

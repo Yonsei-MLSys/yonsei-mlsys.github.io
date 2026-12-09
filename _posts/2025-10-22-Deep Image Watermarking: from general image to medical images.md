@@ -10,7 +10,7 @@ speaker: chanyoung-kim
 
 Recently, deep learning-based image watermarking techniques have been actively studied in various applications such as image copyright protection, data integrity verification, and information security. In the medical imaging domain, the importance of watermarking has been increasing as a technical means to simultaneously ensure patient information protection and data traceability. This presentation explores deep learning-based watermarking methods originally developed for general images and discusses their extension to medical imaging, particularly in synthetic medical image environments.
 
-[PPT](https://docs.google.com/presentation/d/1L-004TWpT_vi1flpSmdXUVcQwenUicd3/edit?usp=sharing&ouid=111948851444227468135&rtpof=true&sd=true)
+[PPT](https://drive.google.com/file/d/1Qu0VmlmckmF1p4C-5Z2xuXJS6Lqx9MHu/view?usp=sharing)
 [CV](https://kochanha.github.io/)
 
 <i>

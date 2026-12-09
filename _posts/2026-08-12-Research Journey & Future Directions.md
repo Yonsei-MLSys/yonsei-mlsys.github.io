@@ -14,7 +14,7 @@ Second, registration aligns images across patients, time points, and modalities,
 Third, image-to-image translation improves low-quality scans or synthesizes one modality from another. I introduce my work on generating 3D brain MRI from CT with 2D diffusion models while keeping the slices consistent.
 Finally, I talk about my next research direction, which brings translation and registration together for image pairs that are not perfectly aligned.
 
-<!-- [PPT](TODO: Google Drive link) -->
+[PPT](https://drive.google.com/file/d/1-b3EcvpVL64JF3As2oFQNrv2mgcUinRA/view?usp=sharing)
 [CV](https://ckbling.github.io/)
 
 <i>

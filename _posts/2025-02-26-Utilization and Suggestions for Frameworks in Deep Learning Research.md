@@ -10,7 +10,7 @@ speaker: sejong-yang
 
 This presentation explores the objectives pursued in deep learning research and the tools utilized to achieve them. It provides practical tips for machine learning researchers and offers system researchers insights into the workflow of machine learning research. The tools introduced include Slurm, Docker, Conda, Git, WandB, PyTorch, and PyTorch-Lightning.
 
-[PPT](https://docs.google.com/presentation/d/1r-REJcXouPQBL93DmC0jOK0borZRfIeXHeMRN4dciNo/edit?usp=share_link)
+[PPT](https://docs.google.com/presentation/d/1cn-LYPQHU_zPdoWn-wp7F06MyQ3jp2-IIEMZB8Ub-UE/edit?usp=sharing)
 [CV](https://yangspace.co.kr/)
 
 <i>

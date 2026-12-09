@@ -10,7 +10,7 @@ speaker: chaerim-lim
 
 With the rapid advancement of machine learning (ML) and increasing industry adoption, organizations are exploring how to seamlessly integrate ML with their existing data and systems. As ML applications expand, a critical challenge arises: how can organizations leverage their well-established data infrastructure to support ML workflows effectively? This talk explores the intersection of ML and data management, focusing on how ML pipelines—from training to inference and deployment—can be optimized from a data-centric perspective. Additionally, we will discuss how data management systems can better support ML-driven applications, particularly in scenarios like Retrieval-Augmented Generation (RAG), and highlight ongoing research in this domain.
 
-[PPT](https://docs.google.com/presentation/d/1kPgoUbWCSQO2ftBObuXDpnnA1wcGEwSB/edit?usp=drive_link&ouid=111948851444227468135&rtpof=true&sd=true)
+[PPT](https://drive.google.com/file/d/1G5yc7UeNYUdi-2SSLm92s-OvsVGQt2ks/view?usp=sharing)
 [CV](https://www.linkedin.com/in/chaerim-lim-5a47b3291/)
 
 <i>

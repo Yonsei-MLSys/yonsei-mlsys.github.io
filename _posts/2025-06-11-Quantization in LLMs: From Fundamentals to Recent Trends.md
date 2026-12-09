@@ -11,7 +11,7 @@ speaker: yoonjun-cho
 Quantization reduces the bitwidth of weights in large language models to enable efficient inference, but often comes at the cost of accuracy. In this talk, I begin with an overview of quantization techniques, outlining their evolution and recent research trends aimed at improving quality and scalability.
 I will then present my recent work on quantization, which focuses on decomposing the weight matrix into a quantized matrix and low-rank components. The talk concludes with a brief discussion of future directions in quantization research.
 
-[PPT](https://drive.google.com/file/d/1kANUhMbtxmFsYG7GXdBnwnAEmOmpdwQi/view?usp=share_link)
+[PPT](https://drive.google.com/file/d/1bpsCVtZkptSacvYz0CRnzHHua-pup_9M/view?usp=sharing)
 [CV](https://cyoonjun.github.io/)
 
 <i>
