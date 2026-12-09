@@ -43,9 +43,12 @@
   name_ko: 송여경
   status: active
 
-- id: wooseok-choi
+- id: useok-choi
+  name: Useok Choi
   name_ko: 최우석
   status: active
+  lab: MICV
+  dept: AI
 
 - id: jason-lee
   name: Jason Lee
