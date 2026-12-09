@@ -197,3 +197,16 @@ a.ml-speaker:hover { text-decoration: none; color: var(--ml-accent); }
 .ml-strip .cta { flex: none; font-size: .9rem; color: var(--ml-accent); }
 .ml-strip:hover .faces .ml-avatar { margin-left: -4px; transition: margin .2s; }
 @media (max-width: 560px) { .ml-strip { flex-direction: column; align-items: flex-start; } }
+
+/* ---------- small screens ---------- */
+@media (max-width: 560px) {
+  .ml-filter input { flex: 1 1 100%; }
+  .ml-next .then { margin-left: 0; flex-basis: 100%; }
+  .ml-hero h1 { font-size: 1.7rem; }
+  .ml-stats { gap: .4rem 1.2rem; }
+  .ml-stats .since { margin-left: 0; flex-basis: 100%; }
+}
+@media (max-width: 360px) {
+  .site-nav { gap: .7rem; font-size: .85rem; }
+  .masthead-title { font-size: 1.1rem; }
+}
