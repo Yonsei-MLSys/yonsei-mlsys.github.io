@@ -8,6 +8,7 @@ title: Home
 {%- assign nsponsors = 0 -%}{%- for lab in site.data.labs -%}{%- if lab[1].sponsor -%}{%- assign nsponsors = nsponsors | plus: 1 -%}{%- endif -%}{%- endfor -%}
 
 <section class="ml-hero">
+  <span class="ml-est">Est. 2025 · Yonsei University</span>
   <h1>Yonsei MLSys</h1>
   <p>We are dedicated to exploring diverse aspects of machine learning and computational systems while fostering a vibrant social community for graduate and undergraduate students interested in computer science at Yonsei University.</p>
   <div class="ml-sponsors">
@@ -19,14 +20,15 @@ title: Home
   <p class="ml-contact">Questions? <a href="mailto:yonsei-mlsys@googlegroups.com">yonsei-mlsys@googlegroups.com</a></p>
 </section>
 
-{% include next-talk.html %}
-
 <div class="ml-stats">
-  <div><b>{{ talks.size }}</b><span>talks since 2025</span></div>
+  <div><b>{{ talks.size }}</b><span>talks</span></div>
   <div><b>{{ speakers.size }}</b><span>speakers</span></div>
   <div><b>{{ active.size }}</b><span>active members</span></div>
   <div><b>{{ nsponsors }}</b><span>sponsoring labs</span></div>
 </div>
+
+{% include next-talk.html %}
+
 
 <div class="ml-section"><h2>Recent talks</h2><a class="more" href="{{ '/talks/' | relative_url }}">Browse all talks →</a></div>
 <div class="ml-recent">
