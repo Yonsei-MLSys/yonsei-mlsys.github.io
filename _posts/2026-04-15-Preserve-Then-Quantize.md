@@ -11,7 +11,7 @@ speaker: yoonjun-cho
 
 Low-bit quantization of large language models often suffers from reconstruction error, as prior methods like QER allocate all low-rank capacity to error approximation while neglecting dominant structure. We propose Structured Residual Reconstruction (SRR), which splits a fixed rank budget between preserving key subspace directions and reconstructing quantization error via a principled one-shot criterion. This captures the trade-off without costly search. Empirically, SRR outperforms QER, integrates with GPTQ and QUIP#, and provides strong initialization for QPEFT, highlighting the importance of balancing preservation and reconstruction.
 
-<!-- [PPT](https://drive.google.com/file/d/1bpsCVtZkptSacvYz0CRnzHHua-pup_9M/view?usp=sharing) -->
+[PPT](https://drive.google.com/file/d/1QoCct8Edpuhx48puqMMBl3N73i9TqQ32/view?usp=sharing)
 [CV](https://cyoonjun.github.io/)
 
 <i>
