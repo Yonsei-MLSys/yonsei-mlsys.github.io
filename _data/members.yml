@@ -207,6 +207,7 @@
 
 - id: hyeoncheol-kim
   name: Hyeoncheol Kim
+  name_ko: "김현철"
   status: alumni
   lab: ASO
   dept: CS
@@ -254,6 +255,7 @@
 
 - id: chaerim-lim
   name: Chaerim Lim
+  name_ko: "임채림"
   status: alumni
   lab: BDAI
   dept: CS
@@ -261,6 +263,7 @@
 
 - id: yejin-lee
   name: Yejin Lee
+  name_ko: "이예진"
   status: alumni
   lab: ToC
   dept: CS
@@ -275,6 +278,7 @@
 
 - id: sungbin-kim
   name: Sungbin Kim
+  name_ko: "김성빈"
   status: alumni
   lab: eSCaL
   dept: EE
@@ -283,6 +287,7 @@
 # ---------------- Guest speakers ----------------
 - id: junyoung-jang
   name: Junyoung Jang
+  name_ko: "장준영"
   status: guest
   lab: AIPR
   dept: School of Computing
@@ -291,6 +296,7 @@
 
 - id: jayong-song
   name: Jayong Song
+  name_ko: "송재용"
   status: guest
   lab: AISys
   dept: EE
@@ -299,6 +305,7 @@
 
 - id: hojae-han
   name: Hojae Han
+  name_ko: "한호재"
   status: guest
   lab: LDI
   affiliation: Seoul National University
@@ -306,6 +313,7 @@
 
 - id: kanghyun-choi
   name: Kanghyun Choi
+  name_ko: "최강현"
   status: guest
   lab: AISys
   dept: EE
@@ -314,6 +322,7 @@
 
 - id: hongsun-jang
   name: Hongsun Jang
+  name_ko: "장홍선"
   status: guest
   lab: AISys
   dept: ECE
