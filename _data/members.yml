@@ -39,9 +39,13 @@
   program: M.S.
   cv: https://drive.google.com/file/d/1clnHmpVgmK_pbFHchKztjG-IHAxNr_VI/view?usp=share_link
 
-- id: yeokyung-song
+- id: yeogyeong-song
+  name: Yeogyeong Song
   name_ko: 송여경
   status: active
+  lab: MICV
+  dept: AI
+  cv: https://0gonge.github.io/
 
 - id: useok-choi
   name: Useok Choi
