@@ -210,3 +210,10 @@ a.ml-speaker:hover { text-decoration: none; color: var(--ml-accent); }
   .site-nav { gap: .7rem; font-size: .85rem; }
   .masthead-title { font-size: 1.1rem; }
 }
+
+/* lab filter on members page */
+.ml-labfilter { margin-bottom: 1rem; }
+.ml-labfilter button span { margin-left: .2rem; font-size: .72rem; color: var(--ml-muted); }
+.ml-labfilter button[aria-pressed="true"] span { color: var(--ml-accent); }
+.ml-labinfo { font-size: .88rem; color: #666; margin: -.3rem 0 .5rem; }
+[hidden] { display: none !important; }

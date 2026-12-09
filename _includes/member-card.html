@@ -1,7 +1,7 @@
 {%- assign m = include.m -%}
 {%- assign lab = site.data.labs[m.lab] -%}
 {%- assign talks = site.posts | where: "speaker", m.id -%}
-<a class="ml-card is-{{ m.status }}" href="{{ '/members/' | append: m.id | append: '/' | relative_url }}">
+<a class="ml-card is-{{ m.status }}" data-lab="{% if lab.sponsor %}{{ m.lab }}{% else %}other{% endif %}" href="{{ '/members/' | append: m.id | append: '/' | relative_url }}">
   {% include avatar.html m=m %}
   <div class="who">
     <div class="name">{{ m.name | default: m.name_ko }}{% if m.name and m.name_ko %}<small>{{ m.name_ko }}</small>{% endif %}</div>

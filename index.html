@@ -13,7 +13,7 @@ title: Home
   <div class="ml-sponsors">
     <span class="lbl">Sponsored by</span>
     {%- for lab in site.data.labs %}{% if lab[1].sponsor %}
-    <a class="ml-chip" href="{{ lab[1].url }}">{{ lab[1].name }}</a>
+    <a class="ml-chip" href="{{ '/members/' | relative_url }}?lab={{ lab[0] }}">{{ lab[1].name }}</a>
     {%- endif %}{% endfor %}
   </div>
   <p class="ml-contact">Questions? <a href="mailto:yonsei-mlsys@googlegroups.com">yonsei-mlsys@googlegroups.com</a></p>

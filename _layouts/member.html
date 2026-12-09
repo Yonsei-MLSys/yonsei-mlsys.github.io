@@ -12,7 +12,7 @@ layout: default
   <div>
     <h1>{{ m.name | default: m.name_ko }}{% if m.name and m.name_ko %}<small>{{ m.name_ko }}</small>{% endif %}</h1>
     <div class="meta">
-      {%- if lab -%}{% if lab.url %}<a href="{{ lab.url }}">{{ lab.name }}</a>{% else %}{{ lab.name }}{% endif %}{%- endif -%}
+      {%- if lab -%}{% if lab.sponsor %}<a href="{{ '/members/' | relative_url }}?lab={{ m.lab }}" title="See all {{ lab.name }} members">{{ lab.name }}</a>{% elsif lab.url %}<a href="{{ lab.url }}">{{ lab.name }}</a>{% else %}{{ lab.name }}{% endif %}{%- endif -%}
       {%- if m.dept %}{% if lab %} · {% endif %}{{ m.dept }}{% endif -%}
       {%- if m.status != "guest" or m.affiliation %} · {{ m.affiliation | default: "Yonsei University" }}{% endif -%}
       {%- if m.program %}<br>{{ m.program }}{% endif -%}
