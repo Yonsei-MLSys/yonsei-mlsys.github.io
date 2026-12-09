@@ -5,6 +5,7 @@ title: Home
 {%- assign talks = site.posts | where_exp: "p", "p.speaker" -%}
 {%- assign speakers = talks | map: "speaker" | uniq -%}
 {%- assign active = site.data.members | where: "status", "active" -%}
+{%- assign nsponsors = 0 -%}{%- for lab in site.data.labs -%}{%- if lab[1].sponsor -%}{%- assign nsponsors = nsponsors | plus: 1 -%}{%- endif -%}{%- endfor -%}
 
 <section class="ml-hero">
   <h1>Yonsei MLSys</h1>
@@ -36,7 +37,7 @@ title: Home
   <div><b>{{ talks.size }}</b><span>talks</span></div>
   <div><b>{{ speakers.size }}</b><span>speakers</span></div>
   <div><b>{{ active.size }}</b><span>active members</span></div>
-  <div><b>{{ site.data.labs | where_exp: "l", "l[1].sponsor" | size }}</b><span>sponsoring labs</span></div>
+  <div><b>{{ nsponsors }}</b><span>sponsoring labs</span></div>
   <div class="since">since Jan 2025</div>
 </div>
 
