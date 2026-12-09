@@ -17,6 +17,11 @@
             </a>
             <small style="margin-left: 10px;">{{ site.tagline }}</small>
           </h3>
+          <nav class="site-nav" aria-label="Main">
+            <a href="{{ '/' | relative_url }}"{% if page.url == '/' %} class="is-current"{% endif %}>Home</a>
+            <a href="{{ '/talks/' | relative_url }}"{% if page.url == '/talks/' %} class="is-current"{% endif %}>Talks</a>
+            <a href="{{ '/members/' | relative_url }}"{% if page.url == '/members/' or page.layout == 'member' %} class="is-current"{% endif %}>Members</a>
+          </nav>
         </div>        
       </div>
 
@@ -26,6 +31,5 @@
     </div>
 
  
-    <script src='{{ site.baseurl }}/public/js/script.js'></script>
   </body>
 </html>

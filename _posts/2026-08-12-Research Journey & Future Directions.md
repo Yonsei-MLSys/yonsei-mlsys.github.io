@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "Research Journey & Future Directions"
+speaker: kyobin-choo
 ---
 
 <h5>

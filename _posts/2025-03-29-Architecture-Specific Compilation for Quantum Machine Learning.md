@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "Architecture-Specific Compilation for Quantum Machine Learning"
+speaker: enhyeok-jang
 ---
 
 <h5>

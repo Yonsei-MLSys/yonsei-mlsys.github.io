@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "Title Diffusion Camera: Path to the Next-Generation Camera via Generative HDR and Personalized Style"
+speaker: jinwoo-kim
 ---
 
 <h5>

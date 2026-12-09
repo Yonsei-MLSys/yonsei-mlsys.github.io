@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "Preserve-Then-Quantize"
+speaker: yoonjun-cho
 ---
 
 

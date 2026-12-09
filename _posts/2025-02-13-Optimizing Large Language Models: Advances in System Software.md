@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "Optimizing Large Language Models: Advances in System Software"
+speaker: heelim-choi
 ---
 
 <h5>

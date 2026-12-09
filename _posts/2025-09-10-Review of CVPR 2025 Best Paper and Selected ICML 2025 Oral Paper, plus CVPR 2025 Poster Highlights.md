@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "Review of CVPR 2025 Best Paper and Selected ICML 2025 Oral Paper, plus CVPR 2025 Poster Highlights"
+speaker: kyobin-choo
 ---
 
 <h5>

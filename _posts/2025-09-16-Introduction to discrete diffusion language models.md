@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "Introduction to discrete diffusion language models"
+speaker: dongjae-jeon
 ---
 
 <h5>

@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "Toward Large Language Reasoning Models"
+speaker: junyoung-jang
 ---
 
 <h5>

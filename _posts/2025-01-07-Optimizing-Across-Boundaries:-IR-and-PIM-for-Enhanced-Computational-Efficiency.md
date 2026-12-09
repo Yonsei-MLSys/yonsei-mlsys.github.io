@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "Optimizing Across Boundaries: IR and PIM for Enhanced Computational Efficiency"
+speaker: heelim-choi
 ---
 
 <h5>

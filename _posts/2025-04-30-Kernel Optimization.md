@@ -1,6 +1,7 @@
 ---
 layout: post
 title: Kernel Optimization
+speaker: kiung-jung
 ---
 
 <h5>

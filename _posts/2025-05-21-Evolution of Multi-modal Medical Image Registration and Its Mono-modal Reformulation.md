@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "Evolution of Multi-modal Medical Image Registration and Its Mono-modal Reformulation"
+speaker: kyobin-choo
 ---
 
 <h5>

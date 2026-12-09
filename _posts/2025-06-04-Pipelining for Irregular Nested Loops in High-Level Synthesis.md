@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "Pipelining for Irregular Nested Loops in High-Level Synthesis"
+speaker: kunmo-jeong
 ---
 
 <h5>

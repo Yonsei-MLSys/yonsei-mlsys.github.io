@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "Uncovering the Intriguing Properties of Vision Transformers: Insights and Applications"
+speaker: chanyoung-kim
 ---
 
 <h5>

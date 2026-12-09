@@ -1,6 +1,7 @@
 ---
 layout: post
 title: Accelerating Your Research Journey with Triton DSL
+speaker: kiung-jung
 ---
 
 <h5>

@@ -1,6 +1,7 @@
 ---
 layout: post
 title: Introduction to the Researches and Projects of Sejong Yang
+speaker: sejong-yang
 ---
 
 <h5>

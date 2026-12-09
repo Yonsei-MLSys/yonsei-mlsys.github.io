@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "Quantization in LLMs: From Fundamentals to Recent Trends"
+speaker: yoonjun-cho
 ---
 
 <h5>

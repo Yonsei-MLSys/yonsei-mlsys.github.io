@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "Shaping Object-Level Visual Understanding with Spectral Insights from Vision Foundation Models"
+speaker: chanyoung-kim
 ---
 <h5>
     Chanyoung Kim - MICV Lab, AI, Yonsei University

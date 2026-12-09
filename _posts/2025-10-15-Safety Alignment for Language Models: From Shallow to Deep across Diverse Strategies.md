@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "Safety Alignment for Language Models: From Shallow to Deep across Diverse Strategies"
+speaker: wonje-jeung
 ---
 
 <h5>

@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "Surviving the PhD Defense - Lessons from Turning Multiple Projects into One Story"
+speaker: sejong-yang
 ---
 
 <h5>

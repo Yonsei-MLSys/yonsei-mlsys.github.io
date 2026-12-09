@@ -8,20 +8,20 @@ layout: default
   {{ content }}
 </div>
 
-{% if site.related_posts.size >= 1 %}
+{%- if page.speaker %}
+{%- assign sm = site.data.members | where: "id", page.speaker | first %}
+{%- assign more = site.posts | where: "speaker", page.speaker %}
 <div class="related">
-  <h2>Related posts</h2>
-  <ul class="related-posts">
-    {% for post in site.related_posts limit:3 %}
-      <li>
-        <h3>
-          <a href="{{ site.baseurl }}{{ post.url }}">
-            {{ post.title }}
-            <small>{{ post.date | date_to_string }}</small>
-          </a>
-        </h3>
-      </li>
-    {% endfor %}
+  <h2>More from {% include speaker.html id=page.speaker %}</h2>
+  {%- if more.size > 1 %}
+  <ul class="ml-talks">
+    {%- for post in more %}{% if post.url != page.url %}
+    <li><span class="date">{{ post.date | date: "%Y.%m.%d" }}</span><a class="title" href="{{ post.url | relative_url }}">{{ post.title }}</a></li>
+    {%- endif %}{% endfor %}
   </ul>
+  {%- endif %}
+  <p><a href="{{ '/members/' | append: page.speaker | append: '/' | relative_url }}">View profile →</a></p>
 </div>
-{% endif %}
+{%- endif %}
+
+{% include talk-links.html %}

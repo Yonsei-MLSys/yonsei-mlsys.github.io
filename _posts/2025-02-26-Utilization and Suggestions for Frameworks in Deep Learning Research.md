@@ -1,6 +1,7 @@
 ---
 layout: post
 title: Utilization and Suggestions for Frameworks in Deep Learning Research
+speaker: sejong-yang
 ---
 
 <h5>

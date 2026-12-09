@@ -1,6 +1,7 @@
 ---
 layout: post
 title: Chanyoung Kim’s Research Introduction and Analysis of ViT Attention Mechanism
+speaker: chanyoung-kim
 ---
 
 <h5>

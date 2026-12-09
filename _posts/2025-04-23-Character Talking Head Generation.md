@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "Character Talking Head Generation"
+speaker: sejong-yang
 ---
 
 <h5>

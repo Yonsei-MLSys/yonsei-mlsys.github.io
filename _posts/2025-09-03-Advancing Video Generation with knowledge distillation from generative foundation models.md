@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "Advancing Video Generation with knowledge distillation from generative foundation models"
+speaker: sejong-yang
 ---
 
 <h5>

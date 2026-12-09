@@ -1,0 +1,43 @@
+---
+layout: default
+---
+{%- assign m = site.data.members | where: "id", page.member | first -%}
+{%- assign lab = site.data.labs[m.lab] -%}
+{%- assign talks = site.posts | where: "speaker", m.id -%}
+
+<a class="ml-back" href="{{ '/members/' | relative_url }}">← All members</a>
+
+<div class="ml-profile is-{{ m.status }}">
+  {% include avatar.html m=m size="lg" %}
+  <div>
+    <h1>{{ m.name | default: m.name_ko }}{% if m.name and m.name_ko %}<small>{{ m.name_ko }}</small>{% endif %}</h1>
+    <div class="meta">
+      {%- if lab -%}{% if lab.url %}<a href="{{ lab.url }}">{{ lab.name }}</a>{% else %}{{ lab.name }}{% endif %}{%- endif -%}
+      {%- if m.dept %}{% if lab %} · {% endif %}{{ m.dept }}{% endif -%}
+      {%- if m.status != "guest" or m.affiliation %} · {{ m.affiliation | default: "Yonsei University" }}{% endif -%}
+      {%- if m.program %}<br>{{ m.program }}{% endif -%}
+    </div>
+    <div class="badges">
+      {%- if m.status == "active" %}<span class="ml-badge active">● Active member</span>
+      {%- elsif m.status == "alumni" %}<span class="ml-badge alumni">Alumni{% if talks.size > 0 %}{% assign y1 = talks.last.date | date: "%Y" %}{% assign y2 = talks.first.date | date: "%Y" %} · {{ y1 }}{% if y2 != y1 %}–{{ y2 }}{% endif %}{% endif %}</span>
+      {%- else %}<span class="ml-badge guest">Guest speaker</span>{% endif -%}
+      {%- if m.role %}<span class="ml-badge role">{{ m.role }}</span>{% endif -%}
+    </div>
+    {%- if m.cv %}<a class="ml-btn" href="{{ m.cv }}">CV / Homepage ↗</a>{% endif %}
+  </div>
+</div>
+
+<div class="ml-section"><h2>Talks</h2><span class="count">{{ talks.size }}</span></div>
+{%- if talks.size == 0 %}
+<p class="ml-lead">No talks posted yet.</p>
+{%- else %}
+<ul class="ml-talks">
+  {%- for post in talks %}
+  <li>
+    <span class="date">{{ post.date | date: "%Y.%m.%d" }}</span>
+    <a class="title" href="{{ post.url | relative_url }}">{{ post.title }}</a>
+    <span class="excerpt">{{ post.content | split: "</h5>" | last | split: "[PPT" | first | split: "<!--" | first | strip_html | truncatewords: 42 }}</span>
+  </li>
+  {%- endfor %}
+</ul>
+{%- endif %}

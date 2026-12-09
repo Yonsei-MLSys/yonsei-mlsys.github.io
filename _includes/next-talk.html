@@ -1,0 +1,32 @@
+{%- comment -%} "Next talk" card. Upcoming dates are baked in at build time; JS picks the first one that hasn't passed. {%- endcomment -%}
+<div class="ml-next" id="ml-next" hidden>
+  <span class="label">Next talk</span>
+  <span class="when" data-when></span>
+  <a class="who" data-who href="#"></a>
+  <span class="then" data-then></span>
+</div>
+<script>
+(function () {
+  var talks = [
+  {%- for t in site.data.schedule -%}
+    {%- assign m = site.data.members | where: "id", t.speaker | first -%}
+    {%- assign lab = site.data.labs[m.lab] -%}
+    {"d":"{{ t.date | date: '%Y-%m-%d' }}","n":{{ m.name | default: m.name_ko | jsonify }},"l":{{ lab.name | default: "" | jsonify }},"u":"{{ '/members/' | append: m.id | append: '/' | relative_url }}"}{% unless forloop.last %},{% endunless %}
+  {%- endfor -%}
+  ];
+  // compare in KST; a talk stays "next" until 20:00 on its day
+  var now = new Date(Date.now() + 9 * 3600e3 - 20 * 3600e3).toISOString().slice(0, 10);
+  var i = talks.findIndex(function (t) { return t.d >= now; });
+  if (i < 0) return;
+  var t = talks[i], el = document.getElementById('ml-next');
+  var d = new Date(t.d + 'T00:00:00');
+  var fmt = d.toLocaleDateString('en-US', { weekday: 'short', month: 'short', day: 'numeric' });
+  el.querySelector('[data-when]').textContent = fmt + ' · 18:00';
+  var who = el.querySelector('[data-who]');
+  who.textContent = t.n + (t.l ? ' (' + t.l + ')' : '');
+  who.href = t.u;
+  var n = talks[i + 1];
+  if (n) el.querySelector('[data-then]').textContent = 'Then ' + new Date(n.d + 'T00:00:00').toLocaleDateString('en-US', { month: 'short', day: 'numeric' }) + ' · ' + n.n;
+  el.hidden = false;
+})();
+</script>

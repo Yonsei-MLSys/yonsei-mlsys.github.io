@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "Understanding Quantum Computing: From Fundamental Concepts to Cryptographic Implications"
+speaker: heelim-choi
 ---
 
 <h5>

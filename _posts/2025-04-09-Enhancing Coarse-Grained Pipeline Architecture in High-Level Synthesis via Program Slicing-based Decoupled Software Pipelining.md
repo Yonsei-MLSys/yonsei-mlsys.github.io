@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "Enhancing Coarse-Grained Pipeline Architecture in High-Level Synthesis via Program Slicing-based Decoupled Software Pipelining"
+speaker: kunmo-jeong
 ---
 
 <h5>

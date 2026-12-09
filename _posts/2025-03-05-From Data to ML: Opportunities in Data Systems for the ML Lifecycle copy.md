@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "From Data to ML: Opportunities in Data Systems for the ML Lifecycle"
+speaker: chaerim-lim
 ---
 
 <h5>

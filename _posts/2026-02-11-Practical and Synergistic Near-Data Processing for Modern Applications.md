@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "Practical and Synergistic Near-Data Processing for Modern Applications"
+speaker: hongsun-jang
 ---
 
 <h5>

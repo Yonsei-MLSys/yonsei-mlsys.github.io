@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "Accelerating Diffusion Model via Inherent Characteristic of Diffusion Process"
+speaker: sungbin-kim
 ---
 
 <h5>

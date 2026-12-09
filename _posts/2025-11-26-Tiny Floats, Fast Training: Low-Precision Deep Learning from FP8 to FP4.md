@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "Tiny Floats, Fast Training: Low-Precision Deep Learning from FP8 to FP4"
+speaker: kanghyun-choi
 ---
 
 <h5>

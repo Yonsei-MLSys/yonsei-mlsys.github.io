@@ -1,0 +1,8 @@
+{%- assign _m = include.m -%}
+{%- if _m.name -%}
+  {%- assign _parts = _m.name | split: " " -%}
+  {%- capture _ini -%}{{ _parts.first | slice: 0 }}{{ _parts.last | slice: 0 }}{%- endcapture -%}
+{%- else -%}
+  {%- assign _ini = _m.name_ko | slice: 1, 2 -%}
+{%- endif -%}
+<span class="ml-avatar {{ include.size }}" data-lab="{{ _m.lab }}" aria-hidden="true">{{ _ini }}{% if _m.status == "active" %}<span class="live"></span>{% endif %}</span>

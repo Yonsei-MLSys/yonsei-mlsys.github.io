@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "Deep Image Watermarking: from general image to medical images"
+speaker: chanyoung-kim
 ---
 
 <h5>

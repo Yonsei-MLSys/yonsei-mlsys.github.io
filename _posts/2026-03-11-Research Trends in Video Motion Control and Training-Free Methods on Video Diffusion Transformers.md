@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "Research Trends in Video Motion Control and Training-Free Methods on Video Diffusion Transformers"
+speaker: kyobin-choo
 ---
 
 <h5>

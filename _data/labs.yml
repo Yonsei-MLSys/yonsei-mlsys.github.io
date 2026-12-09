@@ -1,0 +1,14 @@
+# Lab directory. Members refer to a lab by its key.
+MICV:   { name: "MICV Lab",  url: "https://micv.yonsei.ac.kr/" }
+CIP:    { name: "CIP Lab",   url: "https://www.ciplab.kr/" }
+ASO:    { name: "ASO Lab",   url: "https://sites.google.com/view/asolabysu/home" }
+Core:   { name: "CoreLab",   url: "http://corelab.or.kr/index.php" }
+AI-ISL: { name: "AI-ISL",    url: "https://albert-no.github.io/" }
+S3:     { name: "S3 Lab",    url: "https://cslab.yonsei.ac.kr/home" }
+SSLab:  { name: "SSLab" }
+BDAI:   { name: "BDAI Lab" }
+ToC:    { name: "ToC Lab" }
+eSCaL:  { name: "eSCaL" }
+AISys:  { name: "AISys Lab" }
+AIPR:   { name: "AIPR Lab" }
+LDI:    { name: "LDI Lab" }

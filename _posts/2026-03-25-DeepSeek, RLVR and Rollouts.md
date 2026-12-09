@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "DeepSeek, RLVR and Rollouts"
+speaker: soeun-kim
 ---
 <h5>
     Soeun Kim - AI-ISL, AI, Yonsei University

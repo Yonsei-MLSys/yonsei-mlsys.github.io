@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "ML Compiler in 2020s"
+speaker: kiung-jung
 ---
 
 <h5>

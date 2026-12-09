@@ -1,0 +1,6 @@
+{%- if include.id -%}
+{%- assign sm = site.data.members | where: "id", include.id | first -%}
+{%- if sm -%}
+<a class="ml-speaker" href="{{ '/members/' | append: sm.id | append: '/' | relative_url }}">{% include avatar.html m=sm size="sm" %}<span>{{ sm.name | default: sm.name_ko }}</span></a>
+{%- endif -%}
+{%- endif -%}

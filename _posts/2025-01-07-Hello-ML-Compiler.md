@@ -1,6 +1,7 @@
 ---
 layout: post
 title: Hello DL Compiler
+speaker: kiung-jung
 ---
 
 <h5>

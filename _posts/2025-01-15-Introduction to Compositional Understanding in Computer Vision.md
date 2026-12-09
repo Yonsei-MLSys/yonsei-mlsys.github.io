@@ -1,6 +1,7 @@
 ---
 layout: post
 title: Introduction to Compositional Understanding in Computer Vision
+speaker: jinwoo-kim
 ---
 
 <h5>

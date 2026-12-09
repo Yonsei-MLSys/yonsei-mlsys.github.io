@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "Recent quantization methods"
+speaker: yoonjun-cho
 ---
 
 <h5>

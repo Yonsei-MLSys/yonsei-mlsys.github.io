@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "Breaking the Memory Wall: Toward Efficient LLM Inference from GPU Architectures to Real-World PIM Systems"
+speaker: hyeoncheol-kim
 ---
 
 <h5>

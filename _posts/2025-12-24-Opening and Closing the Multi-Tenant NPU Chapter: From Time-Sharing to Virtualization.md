@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "Opening and Closing the Multi-Tenant NPU Chapter: From Time-Sharing to Virtualization"
+speaker: hyunkyu-kang
 ---
 
 <h5>

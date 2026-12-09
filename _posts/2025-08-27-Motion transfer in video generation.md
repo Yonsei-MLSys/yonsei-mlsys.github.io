@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "Motion transfer in video generation"
+speaker: sunyoung-jung
 ---
 
 <h5>

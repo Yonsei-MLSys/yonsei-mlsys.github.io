@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "VLM Blindness"
+speaker: hyesoo-hong
 ---
 
 <h5>

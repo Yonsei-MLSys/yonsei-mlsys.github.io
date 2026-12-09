@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "Privacy Issues in Diffusion Models: Unveiling Memorization through the Sharpness of Probability Landscapes"
+speaker: dongjae-jeon
 ---
 
 <h5>

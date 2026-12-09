@@ -1,0 +1,50 @@
+{%- comment -%} Turns the plain [PPT]/[CV] links inside talk bodies into pill buttons and adds an inline slide preview (Google Drive / Slides embed, nothing is stored on this site). {%- endcomment -%}
+<script>
+(function () {
+  function embedUrl(href) {
+    var m = href.match(/drive\.google\.com\/file\/d\/([\w-]+)/);
+    if (m) return 'https://drive.google.com/file/d/' + m[1] + '/preview';
+    m = href.match(/docs\.google\.com\/presentation\/d\/([\w-]+)/);
+    if (m) return 'https://docs.google.com/presentation/d/' + m[1] + '/embed';
+    return null;
+  }
+  document.querySelectorAll('.post').forEach(function (post) {
+    var links = Array.prototype.filter.call(post.querySelectorAll('a'), function (a) {
+      return /^(PPT|CV)$/.test(a.textContent.trim());
+    });
+    if (!links.length) return;
+    var bar = document.createElement('div');
+    bar.className = 'ml-links';
+    links[0].parentNode.insertBefore(bar, links[0]);
+    links.forEach(function (a) {
+      var kind = a.textContent.trim();
+      a.className = 'ml-pill';
+      a.target = '_blank'; a.rel = 'noopener';
+      a.textContent = kind === 'PPT' ? 'Slides ↗' : 'CV ↗';
+      bar.appendChild(a);
+      var src = kind === 'PPT' && embedUrl(a.href);
+      if (!src) return;
+      var btn = document.createElement('button');
+      btn.type = 'button'; btn.className = 'ml-pill ghost'; btn.textContent = 'Preview slides';
+      btn.setAttribute('aria-expanded', 'false');
+      bar.appendChild(btn);
+      var box;
+      btn.addEventListener('click', function () {
+        if (!box) {
+          box = document.createElement('div'); box.className = 'ml-preview';
+          box.innerHTML = '<iframe loading="lazy" allowfullscreen title="Slides preview"></iframe>';
+          box.firstChild.src = src;
+          bar.parentNode.insertBefore(box, bar.nextSibling);
+        } else { box.hidden = !box.hidden; }
+        var open = !box.hidden;
+        btn.textContent = open ? 'Hide preview' : 'Preview slides';
+        btn.setAttribute('aria-expanded', open);
+      });
+    });
+    // drop the now-empty line breaks left behind
+    Array.prototype.slice.call(bar.parentNode.childNodes).forEach(function (n) {
+      if (n.nodeType === 3 && !n.textContent.trim()) n.remove();
+    });
+  });
+})();
+</script>

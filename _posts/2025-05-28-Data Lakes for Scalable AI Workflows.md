@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "Data Lakes for Scalable AI Workflows"
+speaker: chaerim-lim
 ---
 
 <h5>

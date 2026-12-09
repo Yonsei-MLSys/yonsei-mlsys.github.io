@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "Introduction to Jason Lee's Career and Research"
+speaker: jason-lee
 ---
 
 <h5>

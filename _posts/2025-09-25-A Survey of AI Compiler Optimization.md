@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "A Survey of AI Compiler Optimization"
+speaker: kiung-jung
 ---
 
 <h5>

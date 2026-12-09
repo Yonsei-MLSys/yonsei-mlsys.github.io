@@ -1,0 +1,321 @@
+# Yonsei MLSys members.
+#
+# id       : used in each talk's front matter (`speaker: <id>`) and in the page URL /members/<id>/
+# status   : active (current cycle) | alumni (past member) | guest (invited speaker)
+# lab      : key in _data/labs.yml
+# dept     : CS | AI | EE | ECE ...
+# program  : optional, e.g. "Ph.D.", "M.S.", "Integrated M.S./Ph.D."
+# cv       : optional CV or homepage link
+# role     : optional, e.g. "Organizer"
+#
+# A member page is created for every entry by _scripts/gen_member_pages.py.
+
+# ---------------- Active (Cycle 7) ----------------
+- id: kyobin-choo
+  name: Kyobin Choo
+  name_ko: 추교빈
+  status: active
+  role: Organizer
+  lab: MICV
+  dept: CS
+  program: Integrated M.S./Ph.D.
+  cv: https://ckbling.github.io/
+
+- id: sunyoung-jung
+  name: Sunyoung Jung
+  name_ko: 정선영
+  status: active
+  lab: MICV
+  dept: AI
+  program: Ph.D.
+  cv: https://drive.google.com/file/d/1sf66FNQarbcGMSQPX_3tyhF0tX5r6k7C/view?usp=sharing
+
+- id: hyunkyung-han
+  name: Hyunkyung Han
+  name_ko: 한현경
+  status: active
+  lab: MICV
+  dept: AI
+  program: M.S.
+  cv: https://drive.google.com/file/d/1clnHmpVgmK_pbFHchKztjG-IHAxNr_VI/view?usp=share_link
+
+- id: yeokyung-song
+  name_ko: 송여경
+  status: active
+
+- id: wooseok-choi
+  name_ko: 최우석
+  status: active
+
+- id: jason-lee
+  name: Jason Lee
+  name_ko: 이재성
+  status: active
+  lab: CIP
+  dept: AI
+  program: Integrated M.S./Ph.D.
+  cv: https://jasonleex1995.github.io/
+
+- id: heechan-choi
+  name: Heechan Choi
+  name_ko: 최희찬
+  status: active
+  lab: CIP
+  dept: AI
+  program: Integrated M.S./Ph.D.
+
+- id: hyeonsu-shin
+  name: Hyeonsu Shin
+  name_ko: 신현수
+  status: active
+  lab: ASO
+  dept: CS
+  program: Integrated M.S./Ph.D.
+
+- id: hansol-son
+  name: Hansol Son
+  name_ko: 손한솔
+  status: active
+  lab: ASO
+
+- id: heelim-choi
+  name: Heelim Choi
+  name_ko: 최희림
+  status: active
+  lab: Core
+  dept: EE
+  program: Integrated M.S./Ph.D.
+  cv: https://sites.google.com/yonsei.ac.kr/heelim/profile
+
+- id: seongho-kim
+  name: Seongho Kim
+  name_ko: 김성호
+  status: active
+  lab: Core
+  dept: EE
+  program: Integrated M.S./Ph.D.
+  cv: https://www.linkedin.com/in/seongho-kim
+
+- id: jaemin-kim
+  name: Jaemin Kim
+  name_ko: 김재민
+  status: active
+  lab: Core
+  dept: EE
+  program: Integrated M.S./Ph.D.
+
+- id: yoonjun-cho
+  name: Yoonjun Cho
+  name_ko: 조윤준
+  status: active
+  lab: AI-ISL
+  dept: CS
+  program: Ph.D.
+  cv: https://cyoonjun.github.io/
+
+- id: sangyeon-yoon
+  name: Sangyeon Yoon
+  name_ko: 윤상연
+  status: active
+  lab: AI-ISL
+  dept: AI
+  program: Integrated M.S./Ph.D.
+
+- id: jongbum-won
+  name: Jongbum Won
+  name_ko: 원종범
+  status: active
+  lab: AI-ISL
+
+- id: so-shin
+  name_ko: 소신
+  status: active
+  lab: AI-ISL
+
+- id: seungwon-ha
+  name: Seungwon Ha
+  name_ko: 하승원
+  status: active
+  lab: S3
+  dept: AI
+  program: Integrated M.S./Ph.D.
+
+- id: minjun-kim
+  name: Minjun Kim
+  name_ko: 김민준
+  status: active
+  lab: S3
+  dept: CS
+  program: Integrated M.S./Ph.D.
+
+- id: joonho-park
+  name: Joonho Park
+  name_ko: 박준호
+  status: active
+  lab: S3
+
+- id: jisoo-jang
+  name: Jisoo Jang
+  name_ko: 장지수
+  status: active
+  lab: SSLab
+  dept: CS
+  program: Integrated M.S./Ph.D.
+  cv: https://drive.google.com/file/d/1gMNOP07TjItw8JkDuo29L8lV91P5gC2i/view?usp=sharing
+
+# ---------------- Alumni ----------------
+- id: kiung-jung
+  name: Kiung Jung
+  name_ko: 정기웅
+  status: alumni
+  role: Former Organizer
+  lab: ASO
+  dept: CS
+  cv: https://quqqu.github.io/curriculum-vitae/
+
+- id: sejong-yang
+  name: Sejong Yang
+  name_ko: 양세종
+  status: alumni
+  lab: CIP
+  dept: CS
+  cv: https://yangspace.co.kr/
+
+- id: chanyoung-kim
+  name: Chanyoung Kim
+  name_ko: 김찬영
+  status: alumni
+  lab: MICV
+  dept: AI
+  cv: https://kochanha.github.io/
+
+- id: jinwoo-kim
+  name: Jinwoo Kim
+  name_ko: 김진우
+  status: alumni
+  lab: CIP
+  dept: CS
+  cv: https://sites.google.com/view/hello-jinwoo
+
+- id: hyunkyu-kang
+  name: Hyunkyu Kang
+  name_ko: 강현규
+  status: alumni
+  lab: ASO
+  dept: CS
+  cv: https://www.linkedin.com/in/hyunkyu-kang-717774362
+
+- id: hyeoncheol-kim
+  name: Hyeoncheol Kim
+  status: alumni
+  lab: ASO
+  dept: CS
+  cv: https://www.linkedin.com/in/hyeoncheol-kim-8a2337285
+
+- id: kunmo-jeong
+  name: Kunmo Jeong
+  name_ko: 정건모
+  status: alumni
+  lab: Core
+  dept: EE
+  cv: https://drive.google.com/file/d/1IG1NWoyJ24GH4STSgbjlvPzWq7McVdJ2/view?usp=sharing
+
+- id: wonje-jeung
+  name: Wonje Jeung
+  name_ko: 정원제
+  status: alumni
+  lab: AI-ISL
+  dept: AI
+  cv: https://drive.google.com/file/d/1nv4hYaR9thk7ABIOq4CDKVIqk31t1qdM/view?usp=sharing
+
+- id: dongjae-jeon
+  name: Dongjae Jeon
+  name_ko: 전동재
+  status: alumni
+  lab: AI-ISL
+  dept: CS
+  cv: https://drive.google.com/file/d/1QMnj4JgkLrx2rbW7kf7hiAOpZ1SJu55j/view?usp=sharing
+
+- id: hyesoo-hong
+  name: Hyesoo Hong
+  name_ko: 홍혜수
+  status: alumni
+  lab: AI-ISL
+  dept: AI
+  cv: https://www.linkedin.com/in/hyesoo-hong-9ba263258
+
+- id: soeun-kim
+  name: Soeun Kim
+  name_ko: 김소은
+  status: alumni
+  lab: AI-ISL
+  dept: AI
+  cv: https://www.linkedin.com/in/soeun-kim-9902432a1/
+
+- id: chaerim-lim
+  name: Chaerim Lim
+  status: alumni
+  lab: BDAI
+  dept: CS
+  cv: https://www.linkedin.com/in/chaerim-lim-5a47b3291/
+
+- id: yejin-lee
+  name: Yejin Lee
+  status: alumni
+  lab: ToC
+  dept: CS
+  cv: https://www.linkedin.com/in/%EC%98%88%EC%A7%84-%EC%9D%B4-3694a5237/
+
+- id: enhyeok-jang
+  name: Enhyeok Jang
+  status: alumni
+  lab: eSCaL
+  dept: EE
+  cv: https://enhyeok.notion.site/Enhyeok-Jang-9f594ec32719477fa5ab8cf0f517a642
+
+- id: sungbin-kim
+  name: Sungbin Kim
+  status: alumni
+  lab: eSCaL
+  dept: EE
+  cv: https://drive.google.com/file/d/1WOigwiy1R8_foR0iqIZh9dgVxp6GKq7s/view?usp=share_link
+
+# ---------------- Guest speakers ----------------
+- id: junyoung-jang
+  name: Junyoung Jang
+  status: guest
+  lab: AIPR
+  dept: School of Computing
+  affiliation: KAIST
+  cv: https://drive.google.com/file/d/1D399ZbH28LGSWpw9rdm8P8K1wwnsH5aZ/view?usp=share_link
+
+- id: jayong-song
+  name: Jayong Song
+  status: guest
+  lab: AISys
+  dept: EE
+  affiliation: Seoul National University
+  cv: https://drive.google.com/file/d/1LckkOslFFCAfksnh6m8UHC7SoGLHESq9/view?usp=sharing
+
+- id: hojae-han
+  name: Hojae Han
+  status: guest
+  lab: LDI
+  affiliation: Seoul National University
+  cv: https://drive.google.com/file/d/1L2qaniux9iQZq6YUGb-SJ55EmOIAFh64/view?usp=sharing
+
+- id: kanghyun-choi
+  name: Kanghyun Choi
+  status: guest
+  lab: AISys
+  dept: EE
+  affiliation: Seoul National University
+  cv: https://drive.google.com/file/d/12H05yhvg4zamk0mWikSXa5tBQ_LI3KTS/view?usp=share_link
+
+- id: hongsun-jang
+  name: Hongsun Jang
+  status: guest
+  lab: AISys
+  dept: ECE
+  affiliation: Seoul National University
+  cv: https://drive.google.com/file/d/1ry8sbfB-Tsm8v9ig3Chgmhc8qWi0uZIV/view?usp=sharing

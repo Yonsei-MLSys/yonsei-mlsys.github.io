@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "Fuzzing: from fundamental to deep research"
+speaker: jisoo-jang
 ---
 
 <h5>

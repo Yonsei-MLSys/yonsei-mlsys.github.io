@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "My Research Journey at CIPLAB"
+speaker: jinwoo-kim
 ---
 
 <h5>

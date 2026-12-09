@@ -1,6 +1,7 @@
 ---
 layout: post
 title: Short Journeys of Exploring Computer Vision Research
+speaker: jinwoo-kim
 ---
 
 <h5>

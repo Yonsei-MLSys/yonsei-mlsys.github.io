@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "Automating and Optimizing Tensor Computation for Processing-in-Memory: From Autotuning to ILP-Based Mapping"
+speaker: hyeoncheol-kim
 ---
 
 <h5>

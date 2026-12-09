@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "Concept Introduction of Diffusion Camera: A Foundation Model for New In-camera Image Processing"
+speaker: jinwoo-kim
 ---
 
 <h5>

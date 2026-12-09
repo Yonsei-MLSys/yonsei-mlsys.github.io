@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "Code Search and Generation with Agentic Language Models"
+speaker: hojae-han
 ---
 
 <h5>

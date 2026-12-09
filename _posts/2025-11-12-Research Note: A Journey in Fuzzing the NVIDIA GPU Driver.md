@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "Research Note: A Journey in Fuzzing the NVIDIA GPU Driver"
+speaker: jisoo-jang
 ---
 
 <h5>

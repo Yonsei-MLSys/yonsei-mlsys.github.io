@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "Image Generation for Brain MRI"
+speaker: sunyoung-jung
 ---
 
 <h5>

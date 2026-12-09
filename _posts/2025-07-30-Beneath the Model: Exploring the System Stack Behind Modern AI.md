@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "Beneath the Model: Exploring the System Stack Behind Modern AI"
+speaker: heelim-choi
 ---
 
 <h5>

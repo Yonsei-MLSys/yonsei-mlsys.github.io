@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "Understanding Cameras from First Principles: Focus, Exposure, and the Bridge from Film to Digital"
+speaker: jason-lee
 ---
 
 <h5>

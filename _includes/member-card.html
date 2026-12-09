@@ -1,0 +1,21 @@
+{%- assign m = include.m -%}
+{%- assign lab = site.data.labs[m.lab] -%}
+{%- assign talks = site.posts | where: "speaker", m.id -%}
+<a class="ml-card is-{{ m.status }}" href="{{ '/members/' | append: m.id | append: '/' | relative_url }}">
+  {% include avatar.html m=m %}
+  <div class="who">
+    <div class="name">{{ m.name | default: m.name_ko }}{% if m.name and m.name_ko %}<small>{{ m.name_ko }}</small>{% endif %}</div>
+    <div class="meta">
+      {%- if lab %}{{ lab.name }}{% endif %}{% if m.dept %}{% if lab %} · {% endif %}{{ m.dept }}{% endif %}
+      {%- if m.program %}<br>{{ m.program }}{% endif -%}
+    </div>
+    <div class="foot">
+      {%- if m.role %}<span class="ml-badge role">{{ m.role }}</span>{% endif -%}
+      {%- if m.status == "alumni" and talks.size > 0 -%}
+        {%- assign y1 = talks.last.date | date: "%Y" -%}{%- assign y2 = talks.first.date | date: "%Y" -%}
+        <span>{{ y1 }}{% if y2 != y1 %}–{{ y2 }}{% endif %}</span>
+      {%- endif -%}
+      <span>{% if talks.size == 0 %}No talks yet{% elsif talks.size == 1 %}1 talk{% else %}{{ talks.size }} talks{% endif %}</span>
+    </div>
+  </div>
+</a>

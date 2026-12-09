@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "Taming Multi-dimensional Parallelism: Communication Compression & Configuration for Scalable LLM Training"
+speaker: jayong-song
 ---
 
 <h5>

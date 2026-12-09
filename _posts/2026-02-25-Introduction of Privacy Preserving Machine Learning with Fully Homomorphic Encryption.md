@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "Introduction of Privacy Preserving Machine Learning with Fully Homomorphic Encryption"
+speaker: seongho-kim
 ---
 
 <h5>

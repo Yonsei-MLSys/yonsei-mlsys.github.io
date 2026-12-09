@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "Power-Gating for Energy-Efficient NPUs"
+speaker: hyeonsu-shin
 ---
 
 <h5>

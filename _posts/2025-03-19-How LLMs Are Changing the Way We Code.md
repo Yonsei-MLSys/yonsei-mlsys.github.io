@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "How LLMs Are Changing the Way We Code"
+speaker: yejin-lee
 ---
 
 <h5>

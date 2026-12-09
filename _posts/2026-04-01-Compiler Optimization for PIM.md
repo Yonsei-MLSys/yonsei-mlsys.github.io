@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "Compiler Optimization for PIM"
+speaker: heelim-choi
 ---
 <h5>
     Heelim Choi - Core Lab, EE, Yonsei University

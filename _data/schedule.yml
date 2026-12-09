@@ -1,0 +1,15 @@
+# Upcoming seminar schedule (mirrors the MLSYS_cycle Google Sheet).
+# Seminars: Wednesdays 18:00. `speaker` is a member id from _data/members.yml.
+- { date: 2026-12-16, speaker: jongbum-won,   catering: S3 }
+- { date: 2026-12-23, speaker: kyobin-choo,   catering: CIP }
+- { date: 2026-12-30, speaker: jason-lee,     catering: CIP }
+- { date: 2027-01-06, speaker: sunyoung-jung, catering: ASO }
+- { date: 2027-01-13, speaker: seongho-kim,   catering: ASO }
+- { date: 2027-01-20, speaker: heechan-choi,  catering: MICV }
+- { date: 2027-01-27, speaker: hyeonsu-shin,  catering: MICV }
+- { date: 2027-02-03, speaker: jisoo-jang,    catering: Core }
+- { date: 2027-02-10, speaker: hansol-son,    catering: Core }
+- { date: 2027-02-17, speaker: hyunkyung-han, catering: AI-ISL }
+- { date: 2027-02-24, speaker: jaemin-kim,    catering: AI-ISL }
+- { date: 2027-03-03, speaker: joonho-park,   catering: S3 }
+- { date: 2027-03-10, speaker: sangyeon-yoon, catering: S3 }
