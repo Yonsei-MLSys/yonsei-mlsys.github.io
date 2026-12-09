@@ -20,7 +20,7 @@
       var kind = a.textContent.trim();
       a.className = 'ml-pill';
       a.target = '_blank'; a.rel = 'noopener';
-      a.textContent = kind === 'PPT' ? 'Slides ↗' : 'CV ↗';
+      a.textContent = kind === 'PPT' ? 'Slides' : 'CV';
       bar.appendChild(a);
       var src = kind === 'PPT' && embedUrl(a.href);
       if (!src) return;

@@ -2,73 +2,47 @@
 layout: default
 title: Home
 ---
+{%- assign talks = site.posts | where_exp: "p", "p.speaker" -%}
+{%- assign speakers = talks | map: "speaker" | uniq -%}
+{%- assign active = site.data.members | where: "status", "active" -%}
 
-<style>
-  .container-home {
-    background-color: #ffffff;
-    padding: 20px;
-    border-radius: 10px;
-    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
-    font-size: 14px;
-    line-height: 2.0;
-  }
-</style>
-
-<div class="container-home">
-  <h3>
-    Welcome to the Yonsei MLSys Student Group Webpage!
-  </h3>
-  <p>
-    We are dedicated to exploring diverse aspects of machine learning and computational systems while fostering a vibrant social community for graduate and undergraduate students interested in computer science at Yonsei University.
-  </p>
-  <p>
-    Feel free to reach out with any questions at <a href="mailto:yonsei-mlsys@googlegroups.com" class="email-link">yonsei-mlsys@googlegroups.com</a>.
-  </p>
-
-  <p>
-    We are currently sponsored by <a href="https://albert-no.github.io/">AI-ISL</a>, <a href="https://sites.google.com/view/asolabysu/home">ASO Lab</a>, <a href="https://www.ciplab.kr/">CIP Lab</a>, <a href="http://corelab.or.kr/index.php">CoreLab</a>, <a href="https://micv.yonsei.ac.kr/">MICV Lab</a> and <a href="https://cslab.yonsei.ac.kr/home">S3 Lab</a>.
-  </p>
-
-  <!-- <p>
-    Senimar Hosts: Kiung Jung, Sejong Yang, Chanyoung Kim
-  </p> -->
-</div>
-
-<br>
+<section class="ml-hero">
+  <h1>Yonsei MLSys</h1>
+  <p>A weekly student seminar at Yonsei University exploring machine learning and computer systems, and a friendly community for graduate and undergraduate students in computer science.</p>
+  <div class="ml-sponsors">
+    <span class="lbl">Sponsored by</span>
+    {%- for lab in site.data.labs %}{% if lab[1].sponsor %}
+    <a class="ml-chip" href="{{ lab[1].url }}">{{ lab[1].name }}</a>
+    {%- endif %}{% endfor %}
+  </div>
+  <p class="ml-contact">Questions? <a href="mailto:yonsei-mlsys@googlegroups.com">yonsei-mlsys@googlegroups.com</a></p>
+</section>
 
 {% include next-talk.html %}
 
-<div class="posts">
-  {% for post in paginator.posts %}
-  <div class="post">
-    <h1 class="post-title">
-      <a href="{{ post.url | absolute_url }}">
-        {{ post.title }}
-      </a>
-    </h1>
-
-    <span class="post-date">{{ post.date | date_to_string }}</span>
-
-    {{ post.content }}
-  </div>
-  {% endfor %}
+<div class="ml-section"><h2>Recent talks</h2><a class="more" href="{{ '/talks/' | relative_url }}">Browse all talks →</a></div>
+<div class="ml-recent">
+  {%- for post in talks limit: 6 %}
+  <article class="ml-talkcard">
+    <span class="date">{{ post.date | date: "%b %-d, %Y" }}</span>
+    <a class="title" href="{{ post.url | relative_url }}">{{ post.title }}</a>
+    <p class="excerpt">{{ post.content | split: "</h5>" | last | strip_html | truncatewords: 40 }}</p>
+    {% include speaker.html id=post.speaker %}
+  </article>
+  {%- endfor %}
 </div>
 
-<!-- <div class="pagination">
-  {% if paginator.next_page %}
-    <a class="pagination-item older" href="{{ paginator.next_page_path | absolute_url }}">Older</a>
-  {% else %}
-    <span class="pagination-item older">Older</span>
-  {% endif %}
-  {% if paginator.previous_page %}
-    {% if paginator.page == 2 %}
-      <a class="pagination-item newer" href="{{ '/' | absolute_url }}">Newer</a>
-    {% else %}
-      <a class="pagination-item newer" href="{{ paginator.previous_page_path | absolute_url }}">Newer</a>
-    {% endif %}
-  {% else %}
-    <span class="pagination-item newer">Newer</span>
-  {% endif %}
-</div> -->
+<div class="ml-stats">
+  <div><b>{{ talks.size }}</b><span>talks</span></div>
+  <div><b>{{ speakers.size }}</b><span>speakers</span></div>
+  <div><b>{{ active.size }}</b><span>active members</span></div>
+  <div><b>{{ site.data.labs | where_exp: "l", "l[1].sponsor" | size }}</b><span>sponsoring labs</span></div>
+  <div class="since">since Jan 2025</div>
+</div>
 
-{% include talk-links.html %}
+<a class="ml-strip" href="{{ '/members/' | relative_url }}">
+  <span class="faces">
+    {%- for m in active %}{% include avatar.html m=m %}{% endfor -%}
+  </span>
+  <span class="cta">Meet the members →</span>
+</a>

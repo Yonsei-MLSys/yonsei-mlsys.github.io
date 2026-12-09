@@ -8,9 +8,11 @@ speaker: jason-lee
     Jason Lee - CIPLab, AI, Yonsei University
 </h5>
 
-This presentation introduces the career journey and research interests of Jaeseong Lee (Jason Lee). It begins with an overview of the AI startup ecosystem, including how AI startups generate revenue and the roles of research scientists and engineers. Jason then shares insights from his experiences at three different AI startups, offering a more detailed perspective on their operations and culture. Finally, he briefly discusses his motivation for starting a PhD and outlines the focus of his upcoming thesis research.
+This talk provides a first-principles introduction to camera systems, motivated by modern research problems such as image super-resolution, video restoration, and diffusion-based imaging pipelines. Starting from the fundamental question of how images are formed, we revisit film cameras to understand the physical foundations of focus and exposure, including lens movement, depth of field, and the exposure triangle (ISO, shutter speed, and aperture).
+We then transition to digital cameras, where these principles are extended through computational mechanisms such as autofocus (phase detection and contrast-based methods) and metering strategies. By unifying the concepts of “recognition” and “control” in autofocus, and linking exposure to perceptual assumptions like 18% gray, the talk builds an intuitive yet rigorous understanding of how cameras capture images.
+Ultimately, this presentation aims to bridge classical camera principles with modern computational imaging and machine learning, highlighting why a deep understanding of camera systems is essential for designing reliable and faithful image processing models.
 
-[PPT](https://drive.google.com/file/d/16tr3bgcdHYi77GzVN2XGarbXXaQrlZRX/view?usp=share_link)
+[PPT](https://drive.google.com/file/d/1tmZkZZoC8F3vyIu9z_HLJuaZQhaq6ta9/view?usp=sharing)
 [CV](https://jasonleex1995.github.io/)
 
 <i>

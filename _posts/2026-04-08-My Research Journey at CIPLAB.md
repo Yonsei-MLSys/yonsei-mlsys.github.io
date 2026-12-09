@@ -8,11 +8,11 @@ speaker: jinwoo-kim
     Jinwoo Kim - CIP Lab, CS, Yonsei University
 </h5>
 
-This talk provides a first-principles introduction to camera systems, motivated by modern research problems such as image super-resolution, video restoration, and diffusion-based imaging pipelines. Starting from the fundamental question of how images are formed, we revisit film cameras to understand the physical foundations of focus and exposure, including lens movement, depth of field, and the exposure triangle (ISO, shutter speed, and aperture).
-We then transition to digital cameras, where these principles are extended through computational mechanisms such as autofocus (phase detection and contrast-based methods) and metering strategies. By unifying the concepts of “recognition” and “control” in autofocus, and linking exposure to perceptual assumptions like 18% gray, the talk builds an intuitive yet rigorous understanding of how cameras capture images.
-Ultimately, this presentation aims to bridge classical camera principles with modern computational imaging and machine learning, highlighting why a deep understanding of camera systems is essential for designing reliable and faithful image processing models.
+In this talk, I look back on my research journey at CIPLAB across its past, present, and future. I first revisit my earlier projects from 2020 to 2024, spanning video instance segmentation, auto white balancing, video event boundary detection, neuro-symbolic AI, object-centric learning, and super-resolution, and the lessons each of them left me with.
+I then introduce my current direction, the Diffusion Camera, which asks what a camera and a good photograph should be in the era of generative models, and walk through recent work on generative photography, retouching, reasoning-based photography, and personalized photography.
+Finally, I share where I want to go next: compositional image processing toward unified photography, and redesigning the photography experience itself.
 
-[PPT](https://drive.google.com/file/d/1tmZkZZoC8F3vyIu9z_HLJuaZQhaq6ta9/view?usp=sharing)
+[PPT](https://drive.google.com/file/d/1_w5qM9K6gWi3ZkyKmzRfLLITQn4pFfZu/view?usp=sharing)
 [CV](https://sites.google.com/view/hello-jinwoo)
 
 <i>
