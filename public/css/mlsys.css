@@ -184,7 +184,7 @@ a.ml-speaker:hover { text-decoration: none; color: var(--ml-accent); }
 }
 .ml-talkcard .ml-speaker { margin-top: auto; padding-top: .3rem; }
 
-.ml-stats { display: flex; flex-wrap: wrap; align-items: baseline; gap: .4rem 1.8rem; margin: 2.4rem 0 1.4rem; padding: 1rem 0; border-top: 1px solid var(--ml-line); border-bottom: 1px solid var(--ml-line); }
+.ml-stats { display: flex; flex-wrap: wrap; align-items: baseline; gap: .4rem 1.8rem; margin: -1rem 0 2.2rem; padding: .9rem 0; border-top: 1px solid var(--ml-line); border-bottom: 1px solid var(--ml-line); }
 .ml-stats b { font-size: 1.5rem; color: #313131; margin-right: .3rem; font-variant-numeric: tabular-nums; }
 .ml-stats span { color: #777; font-size: .9rem; }
 .ml-stats .since { margin-left: auto; color: var(--ml-muted); font-size: .8rem; }

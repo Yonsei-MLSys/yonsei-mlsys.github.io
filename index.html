@@ -21,6 +21,13 @@ title: Home
 
 {% include next-talk.html %}
 
+<div class="ml-stats">
+  <div><b>{{ talks.size }}</b><span>talks since 2025</span></div>
+  <div><b>{{ speakers.size }}</b><span>speakers</span></div>
+  <div><b>{{ active.size }}</b><span>active members</span></div>
+  <div><b>{{ nsponsors }}</b><span>sponsoring labs</span></div>
+</div>
+
 <div class="ml-section"><h2>Recent talks</h2><a class="more" href="{{ '/talks/' | relative_url }}">Browse all talks →</a></div>
 <div class="ml-recent">
   {%- for post in talks limit: 6 %}
@@ -33,13 +40,6 @@ title: Home
   {%- endfor %}
 </div>
 
-<div class="ml-stats">
-  <div><b>{{ talks.size }}</b><span>talks</span></div>
-  <div><b>{{ speakers.size }}</b><span>speakers</span></div>
-  <div><b>{{ active.size }}</b><span>active members</span></div>
-  <div><b>{{ nsponsors }}</b><span>sponsoring labs</span></div>
-  <div class="since">since Jan 2025</div>
-</div>
 
 <a class="ml-strip" href="{{ '/members/' | relative_url }}">
   <span class="faces">
