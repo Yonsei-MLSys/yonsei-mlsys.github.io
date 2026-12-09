@@ -43,9 +43,12 @@ title: Home
 </div>
 
 
-<a class="ml-strip" href="{{ '/members/' | relative_url }}">
-  <span class="faces">
-    {%- for m in active %}{% include avatar.html m=m %}{% endfor -%}
-  </span>
-  <span class="cta">Meet the members →</span>
-</a>
+<div class="ml-section"><h2>Active members</h2><span class="count">{{ active.size }}</span><a class="more" href="{{ '/members/' | relative_url }}">Meet all members →</a></div>
+<div class="ml-people">
+  {%- for m in active %}
+  {%- assign lab = site.data.labs[m.lab] %}
+  <a class="ml-person" href="{{ '/members/' | append: m.id | append: '/' | relative_url }}" title="{{ m.name | default: m.name_ko }}{% if lab %} · {{ lab.name }}{% endif %}">
+    {% include avatar.html m=m size="sm" %}<span>{{ m.name | default: m.name_ko }}</span>
+  </a>
+  {%- endfor %}
+</div>

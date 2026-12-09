@@ -189,15 +189,6 @@ a.ml-speaker:hover { text-decoration: none; color: var(--ml-accent); }
 .ml-stats span { color: #777; font-size: .9rem; }
 .ml-stats .since { margin-left: auto; color: var(--ml-muted); font-size: .8rem; }
 
-.ml-strip { display: flex; align-items: center; justify-content: space-between; gap: 1rem; margin-bottom: 2rem; text-decoration: none; }
-.ml-strip:hover { text-decoration: none; }
-.ml-strip .faces { display: flex; flex-wrap: wrap; padding-left: 10px; }
-.ml-strip .faces .ml-avatar { width: 34px; height: 34px; font-size: .68rem; margin-left: -8px; border: 2px solid #fff; box-sizing: content-box; }
-.ml-strip .faces .ml-avatar .live { display: none; }
-.ml-strip .cta { flex: none; font-size: .9rem; color: var(--ml-accent); }
-.ml-strip:hover .faces .ml-avatar { margin-left: -4px; transition: margin .2s; }
-@media (max-width: 560px) { .ml-strip { flex-direction: column; align-items: flex-start; } }
-
 /* ---------- small screens ---------- */
 @media (max-width: 560px) {
   .ml-filter input { flex: 1 1 100%; }
@@ -219,3 +210,13 @@ a.ml-speaker:hover { text-decoration: none; color: var(--ml-accent); }
 [hidden] { display: none !important; }
 
 .ml-est { display: inline-block; margin-bottom: .35rem; font-size: .72rem; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: var(--ml-accent); }
+
+/* home: active member pills */
+.ml-people { display: grid; grid-template-columns: repeat(auto-fill, minmax(180px, 1fr)); gap: .5rem; margin-bottom: 2.5rem; }
+.ml-person { display: flex; align-items: center; gap: .5rem; padding: .4rem .6rem; border: 1px solid var(--ml-line); border-radius: 999px; background: #fff; color: #444; font-size: .85rem; text-decoration: none; white-space: nowrap; overflow: hidden; }
+.ml-person span:last-child { overflow: hidden; text-overflow: ellipsis; }
+.ml-person:hover { border-color: #cfdff0; color: var(--ml-accent); text-decoration: none; }
+.ml-person .ml-avatar { flex: none; }
+.ml-person .ml-avatar .live { display: none; }
+.ml-section .count + .more { margin-left: auto; }
+@media (max-width: 420px) { .ml-people { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
