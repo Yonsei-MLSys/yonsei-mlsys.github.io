@@ -30,4 +30,5 @@ giscus:
   repo: Yonsei-MLSys/yonsei-mlsys.github.io
   repo_id: R_kgDONhOtmg
   category: Announcements
-  category_id: DIC_kwDONhOtms4DNDdh
+  # Disabled for now. To turn comments back on, set: DIC_kwDONhOtms4DNDdh
+  category_id: ""
