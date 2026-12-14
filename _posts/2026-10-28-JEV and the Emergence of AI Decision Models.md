@@ -14,5 +14,5 @@ While large language models (LLMs) are primarily designed for text generation, m
 [CV](https://cyoonjun.github.io/)
 
 <i>
-    Catering Courtesy of <a href="https://micv.yonsei.ac.kr/">MICV</a>
+    Catering Courtesy of <a href="https://micv.yonsei.ac.kr/">MICV Lab</a>
 </i>
