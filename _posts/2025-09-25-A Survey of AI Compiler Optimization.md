@@ -15,7 +15,7 @@ Major DSL, including Triton, Helion, and Cute DSL, are outlined.
 The talk concludes with a summary of the optimizations each DSL family aims to automate, including fusion, tiling, memory scheduling, layout transformations, and hardware-specialized kernel generation.
 
 [PPT](https://docs.google.com/presentation/d/1YFl-bxb39gGDAaX0668r_BTa_4rMDYXPxZuTEjM09W4/edit?usp=sharing)
-[CV](https://quqqu.github.io/curriculum-vitae/)
+[CV](https://kiungjung.github.io/curriculum-vitae/)
 
 <i>
     Catering Courtesy of <a href="https://micv.yonsei.ac.kr/">MICV Lab</a>

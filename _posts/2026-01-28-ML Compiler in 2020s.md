@@ -14,7 +14,7 @@ Modern compiler technologies covered include torch.compile and TensorRT, highlig
 Finally, the discussion leverages background technologies such as IR, CUDA UVM, CXL, and Intel DSA to explore data offloading solutions for cost-efficient inference and memory shortage issues.
 
 [PPT](https://docs.google.com/presentation/d/1AoIe0VOxuc5YQ48IZVRMVtQ6XdJVPKdzCbtweBVj2Hk/edit?usp=sharing)
-[CV](https://quqqu.github.io/curriculum-vitae/)
+[CV](https://kiungjung.github.io/curriculum-vitae/)
 
 <i>
     Catering Courtesy of <a href="https://www.ciplab.kr/">CIP Lab</a>
