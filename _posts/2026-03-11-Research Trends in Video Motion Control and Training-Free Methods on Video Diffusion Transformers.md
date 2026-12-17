@@ -8,11 +8,11 @@ speaker: kyobin-choo
     Kyobin Choo - MICV Lab, CS, Yonsei University
 </h5>
 
-This talk presents an overview of research on motion-controllable video generation, including motion transfer and user-specified motion control.
-In particular, it focuses on user-specified motion control and examines how the shift in backbone architecture from diffusion U-Nets to diffusion transformers (DiTs) affects the applicability of existing training-free methods. We analyze to what extent these U-Net–based approaches remain effective in DiTs, and discuss the underlying reasons for their limitations.
-Finally, we introduce recent work by Kyobin Choo, which proposes a novel training-free framework for enabling user-specified motion control in DiT-based video generation.
+Text prompts alone cannot specify when, where, and how fast objects or the camera should move, which motivates motion-controllable video generation with spatial motion prompts such as bounding-box trajectories, point tracks, mask warping, and optical flow. This talk first reviews existing approaches in this area: fine-tuning-based methods that inject motion conditions through control branches, warped input noise, or extra tokens, as well as training-free methods for motion transfer and user-specified motion control, such as noise warping and feature-level latent optimization. It then examines why these training-free methods, developed for diffusion U-Nets, largely break down on modern video diffusion transformers (DiTs), whose temporal correspondences are encoded mainly in attention rather than in feature maps.
 
-<!-- [PPT](https://docs.google.com/presentation/d/12k57gdD-SyiWHUwCdYcTt1udQZHU1FNl/edit?usp=share_link&ouid=111948851444227468135&rtpof=true&sd=true) -->
+Building on this analysis, the talk introduces QWERTY, a training-free motion control framework built on query-warped video DiTs. QWERTY directly steers attention by warping the queries of each frame, using the clean structure of the first-frame features as a reference. To avoid disrupting the model's internal temporal encoding, Semantic-Temporal Channel Decomposition (STCD) isolates the frame-consistent semantic subspace of the queries and warps only that subspace, with spatial and temporal RoPE applied separately. The resulting query-warped prediction serves as motion guidance during sampling and can optionally drive self-guided latent optimization. QWERTY supports both object motion control through mask warping and camera control through optical flow, outperforming prior training-free methods and performing on par with or better than a fine-tuned baseline. The talk closes with practical applications and failure cases.
+
+[PPT](https://drive.google.com/file/d/13-T21NacOrHxe7s346_ekwCkm2h9WLki/view?usp=sharing)
 [CV](https://ckbling.github.io/)
 
 <i>
