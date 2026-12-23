@@ -138,9 +138,11 @@
   lab: AI-ISL
 
 - id: so-shin
+  name: Shin So
   name_ko: 소신
   status: active
   lab: AI-ISL
+  dept: AI
 
 - id: seungwon-ha
   name: Seungwon Ha

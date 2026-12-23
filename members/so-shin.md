@@ -1,6 +1,6 @@
 ---
 layout: member
-title: "소신"
+title: "Shin So"
 member: so-shin
 permalink: /members/so-shin/
 ---
